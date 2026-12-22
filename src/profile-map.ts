@@ -194,7 +194,7 @@ export const PACKAGE_CHECKS: Array<{ id: string; artifact: string; coverage: 'fu
       + '(framework games/keno/ALGORITHM.md), by an implementer who never opened Duel\'s code; Duel\'s published Verify-tab '
       + 'code is run as a second check, not used as the source. Through v1.1.0 src/rng.ts was a port of that code and cited '
       + '18 of its lines (OPERATOR_SOURCE_CITES); the port and the citation table are gone. Duel publishes the draw code as '
-      + 'the code panel of its Verify tab (E03 shows it collapsed); Paulo copied it verbatim on 2026-09-25 (duel.com → '
+      + 'the code panel of its Verify tab (E03 shows it collapsed); ProvablyFair.org copied it verbatim on 2026-09-25 (duel.com → '
       + 'Provably Fair → Verify → Expand → Copy) to evidence/verify-tab/duel-verify-tab-keno-2026-09-25.js (E13, SHA-256 '
       + 'b75c1ca2…), pinned with its runner in src/operator-verifier.ts. The asserts: (1) "unit tests reproduce '
       + 'captured bets from their revealed seeds … against the operator\'s published source" — the Second check block in '

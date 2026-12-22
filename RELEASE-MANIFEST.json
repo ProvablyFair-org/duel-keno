@@ -2,7 +2,7 @@
   "auditId": "PF-2026-DL03",
   "game": "keno",
   "casino": "duel",
-  "release": "v1.2.2",
+  "release": "v1.2.3",
   "framework": "1.1",
   "simulation": {
     "seeding": "pinned",
@@ -31,7 +31,7 @@
     "outputs/payout-coverage.json": "e627bc8bc49ff0f8efb0a64a4516c9638c2af1de8f2e7842cd96ffcf0e5e8570",
     "outputs/rtp-convergence.html": "ceb2f732a43da4439fa36af88c33f79acf177e50cb9309d06ceafaf98616e77f",
     "outputs/simulation-results.json": "c8543cce21bef6707099b0f29676abe2712fdb3ce0c85f46e3c9a014f12f0de7",
-    "outputs/verification-results.json": "4a99d37c94dca70b6a60d64d2790ca9e3fa32d5c11c0fb3201a027284f38611f",
+    "outputs/verification-results.json": "7dafce5daf24bf9b90ba17dac5ee977c22229bd4ceaba794f79a6a1b627f6153",
     "outputs/rtp-claim-table.json": "01af5577a3032d467cd262fe4897705a6aa849f025b44f08283d35a1decceddb",
     "evidence/keno-config-live-2026-10-05.json": "787f9bad764a1cf5a8db9b7d166582b072c197a7ffd8eda6019d6c3817478d84",
     "evidence/keno-config-live-2026-10-05.meta.json": "71a685bb12afab19a2acfb2177b4012be37840174a5e03c6ff2fcca4dbbf64da",
@@ -56,7 +56,7 @@
     "stage": "production",
     "qualifier": null
   },
-  "supersedes": "v1.2.1",
+  "supersedes": "v1.2.2",
   "signature": "SHA256:gEujiJm2pRyq7lQsfYQfQ1r97H/J7GdaKHbOW8GtikY",
   "falsifiability": {
     "registry": "tests/mutations.json",
